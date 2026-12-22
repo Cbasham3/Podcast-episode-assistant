@@ -1,0 +1,33 @@
+Podcast: Campus to Career
+Episode 12: Landing Your First Tech Internship
+Hosts: Maya and Jordan
+
+[00:00] MAYA: Welcome back to Campus to Career, the show where we talk about getting from the classroom to your first real job. I'm Maya.
+
+[00:06] JORDAN: And I'm Jordan. Today's topic is one a lot of listeners asked for: how do you land your first tech internship when you don't have any experience yet?
+
+[00:15] MAYA: The classic catch-22. Every posting wants experience, but you need the internship to get experience.
+
+[00:21] JORDAN: Right. So let's start with the resume. The biggest mistake I see is students listing class names instead of what they built. "Data Structures" tells a recruiter nothing. "Built a route planner that finds the shortest path on real map data" tells them a lot.
+
+[00:38] MAYA: Projects are your experience. Even a small one counts if you can explain it clearly.
+
+[00:44] JORDAN: Which brings us to tip number two: put your projects on GitHub. Recruiters do click those links. A clean README with a short description, how to run it, and a screenshot goes a long way.
+
+[01:02] MAYA: And write the README for a human, not for yourself. Say what problem the project solves in the first sentence.
+
+[01:09] JORDAN: Tip three is timing. Big companies open summer internship applications as early as August or September. If you wait until spring, a lot of spots are already gone.
+
+[01:20] MAYA: But don't panic if you missed that window. Smaller companies and startups often hire much later, sometimes just a few weeks before the start date.
+
+[01:30] JORDAN: Good point. Tip four: use your network, even if you think you don't have one. Classmates, professors, family friends, your campus job, alumni on LinkedIn. A short, polite message asking for fifteen minutes of advice works surprisingly well.
+
+[01:47] MAYA: Don't open with "can you get me a job." Open with curiosity about their work.
+
+[01:53] JORDAN: Exactly. And last tip: practice explaining your work out loud. In interviews, the students who stand out aren't always the ones with the fanciest projects. They're the ones who can say what they built, why they made certain choices, and what they'd do differently.
+
+[02:10] MAYA: Including the mistakes. Talking about a bug you fixed is a great interview story.
+
+[02:15] JORDAN: So to recap: turn classes into projects, put them on GitHub with a good README, apply early but keep looking late, reach out to people, and practice telling the story of your work.
+
+[02:27] MAYA: That's it for this episode. If you landed an internship using any of these tips, write in and tell us. See you next week on Campus to Career.
