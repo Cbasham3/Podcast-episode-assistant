@@ -1,0 +1,11 @@
+# Secrets - never upload your API key
+.env
+
+# Generated show notes (a sample is kept in examples/)
+output/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
